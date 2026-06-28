@@ -1,2 +1,0 @@
-# mansa-traders
-E-COMMERCE WEBSITE FOR MANSA TRADERS
